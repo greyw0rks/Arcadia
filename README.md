@@ -2,7 +2,7 @@
 
 Arcadia is a forecasting game. Pick a market, make a call, and see how you stack up against another player. You can challenge a friend to a duel even if you each want to trade a different market.
 
-[Arcadia home](https://arcadia.uno) · [Open the app](https://arcadia.uno/app) · [Browse markets](https://arcadia.uno/markets)
+[Arcadia home](https://arcadia.uno) · [Open the app](https://play.arcadia.uno/app) · [Browse markets](https://play.arcadia.uno/markets)
 
 ## Play
 
@@ -12,7 +12,7 @@ Arcadia is a forecasting game. Pick a market, make a call, and see how you stack
 
 The crypto terminals cover SOL, BTC, ETH, JUP, JTO, and PYTH. Free-play rounds use confirmed Kraken candles. Arcadia-managed PREDICT markets can settle automatically from the closing candle. Markets created by other operators follow their published settlement rules.
 
-See finalized swaps, fees, and redemptions in the [PREDICT analytics dashboard](https://arcadia.uno/integrations/predict). The dashboard includes devnet test activity.
+See finalized swaps, fees, and redemptions in the [PREDICT analytics dashboard](https://play.arcadia.uno/integrations/predict). The dashboard includes devnet test activity.
 
 ## Run it locally
 
@@ -37,7 +37,7 @@ Arcadia runs as one Next.js app on Vercel. The landing page uses `arcadia.uno`, 
 ## In the repo
 
 - `app/forecasting/` contains the markets, arena, and player screens.
-- `app/v1/` contains forecasting, wallet sign-in, and the [OpenAPI definition](https://arcadia.uno/v1/openapi.json).
+- `app/v1/` contains forecasting, wallet sign-in, and the [OpenAPI definition](https://play.arcadia.uno/v1/openapi.json).
 - `lib/forecasting/` handles pricing feeds, XP, PREDICT trades, and settlement.
 - `app/arcade/` contains the original Celo quiz arcade.
 
