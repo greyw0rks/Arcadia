@@ -21,6 +21,27 @@ const nextConfig = {
       : false,
   },
 
+  async redirects() {
+    const redirects = [{
+      source: "/",
+      has: [{ type: "host", value: "play\\.arcadia\\.uno" }],
+      destination: "/app",
+      permanent: false,
+    }];
+
+    // Enable the apex redirects after the app hostname has working HTTPS.
+    if (process.env.ARCADIA_PLAY_HOST_ENABLED === "1") {
+      redirects.push({
+        source: "/:section(app|markets|arena|ranked|leaderboards|seasons|quests|achievements|guilds|rewards|intelligence|portfolio|profile|player|friends|notifications|settings|connect|developers|studio|admin|status|help|market-rules|responsible-play|integrations|predictions)/:path*",
+        has: [{ type: "host", value: "arcadia\\.uno" }],
+        destination: "https://play.arcadia.uno/:section/:path*",
+        permanent: false,
+      });
+    }
+
+    return redirects;
+  },
+
   async rewrites() {
     if (!backendUrl) return [];
     const base = backendUrl.replace(/\/$/, "");
